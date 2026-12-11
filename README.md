@@ -6,7 +6,7 @@ Originally from Manipur and raised in Delhi, I spend my time bridging observatio
 
 ---
 
-### 💡 Interests & Obsessions
+### 💡 Interests
 
 * **Radio Astronomy:** Designing and operating low-cost radio telescope setups—from capturing 11.7 GHz solar transits on a modified Tata Sky dish to optimizing custom 21 cm hydrogen line feed antennas.
 * **Acoustics & Wave Physics:** Modeling room impulse responses, wave propagation, and spatial audio through custom 2D/3D numerical solvers and acoustic environments.
