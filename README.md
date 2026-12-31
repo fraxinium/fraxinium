@@ -115,18 +115,9 @@ afk = {
 
 <div align="center">
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <em>"A slow-burning fire lasts longer than the brightest spark."</em><br>
-      — <strong>Yengkhom Arvind Singh (<code>Fraxinium</code>)</strong>
-    </td>
-    <td width="50%" align="center">
-      <em>"Don't worry, it's not dramatic. Being open is never dramatic."</em><br>
-      — <strong>A. M.</strong>
-    </td>
-  </tr>
-</table>
+| | |
+| :---: | :---: |
+| *"A slow-burning fire lasts longer than the brightest spark."*<br>— **Yengkhom Arvind Singh (`Fraxinium`)** | *"Don't worry, it's not dramatic. Being open is never dramatic."*<br>— **A. M.** |
 
 *A slow-burning fire lasts longer than the brightest spark.*  
 — **Yengkhom Arvind Singh (`Fraxinium`)**
