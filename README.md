@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Yengkhom Arvind Singh (`Fraxinium`)
+# Heyya, I'm Yengkhom Arvind Singh (`Fraxinium`)
 
 **2nd-Year Integrated BS-MS Physics Student · IIT Roorkee**  
 Radio Astronomy · Polar Radar · Computational Simulation · Acoustic Physics
@@ -60,10 +60,10 @@ artistic = {
 ```
 
 ```python
-# In [2]: active radar study — Trailblizzard (v1.0-rec1-2)
+# In [2]: active radar study — Trailblizzard (v1.0-Trailblizz)
 trailblizzard = {
     "repo": "fraxinium/Trailblizzard",
-    "layout": ["01_rec1-2", "02_fake017_check", "03_multilake_screen"],
+    "layout": ["01_rec1-2"],
     "target": "Antarctic subglacial lake Rec1-2 (574.3 km^2)",
     "data": "36 radar frames (2011–2018) at 9.5 & 50 MHz",
     "finding": "+3.68 to +6.02 dB uncalibrated brightness diff (2018 null)",
@@ -87,7 +87,7 @@ trailblizzard["verdict"]
 
 ### 🧭 Explore the Archive
 
-- 🧊 **[Trailblizzard](https://github.com/fraxinium/Trailblizzard)** ⟶ Polar radar research hub (`01_rec1-2`, `02_fake017_check`, `03_multilake_screen`)
+- ❄️ **[Trailblizzard](https://github.com/fraxinium/Trailblizzard)** ⟶ Polar radar research hub
 - 📡 **Radio Astronomy** ⟶ 11.7 GHz solar transits & custom 21 cm hydrogen-line feed design
 - 🔊 **Acoustic Physics** ⟶ 2D/3D FDTD wave solvers & room impulse response modeling
 - 🧪 **Simulations & ML** ⟶ From-scratch N-body dynamics, evolutionary design & scientific ML
@@ -108,7 +108,7 @@ trailblizzard["verdict"]
 
 <div align="center">
 
-*Half-formed ideas, tested until physics agrees or breaks.*  
+*A slow-burning fire lasts longer than the brightest spark.*  
 — **Yengkhom Arvind Singh (`Fraxinium`)**
 
 </div>
