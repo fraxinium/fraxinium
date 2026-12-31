@@ -102,16 +102,6 @@ afk = {
 
 ---
 
-### 🧭 Explore the Archive
-
-- ❄️ **[Trailblizzard](https://github.com/fraxinium/Trailblizzard)** ⟶ Polar radar research hub
-- 📡 **Radio Astronomy** ⟶ 11.7 GHz solar transits & custom 21 cm hydrogen-line feed design
-- 🔊 **Acoustic Physics** ⟶ 2D/3D FDTD wave solvers & room impulse response modeling
-- 🧪 **Simulations & ML** ⟶ From-scratch N-body dynamics, evolutionary design & scientific ML
-- ✍️ **Creative & Notes** ⟶ Speculative fiction, poetry, analog sketches & lyric analysis
-
----
-
 ### 📊 GitHub Telemetry
 
 <div align="center">
