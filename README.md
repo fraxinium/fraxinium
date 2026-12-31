@@ -115,7 +115,7 @@ afk = {
 
 <div align="center">
 
-*A slow-burning fire lasts longer than the brightest spark.*\  
+*A slow-burning fire lasts longer than the brightest spark.*
 — **Yengkhom Arvind Singh (`Fraxinium`)**
 
 *Don't worry, it's not dramatic. Being open is never dramatic.*\
