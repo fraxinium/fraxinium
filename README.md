@@ -3,6 +3,7 @@
 # Heyya, I'm Yengkhom Arvind Singh (`Fraxinium`)
 
 **2nd-Year Integrated BS-MS Physics Student · IIT Roorkee**  
+CR, 2nd-Year BS-MS Physics · Member, Physics & Astronomy Club (PaAC), IITR  
 Radio Astronomy · Polar Radar · Computational Simulation · Acoustic Physics
 
 [![GitHub](https://img.shields.io/badge/GitHub-@fraxinium-181717?style=for-the-badge&logo=github)](https://github.com/fraxinium)
@@ -52,35 +53,51 @@ technical = {
 }
 
 artistic = {
-    "analog_art": ["anime character sketches", "shading studies", "vintage outfit designs", "poetry"],
-    "photography": ["everyday moments", "framing", "color grading"],
-    "worldbuilding": ["hard sci-fi & psychological horror", "institutional lore", "anomalous physics math"],
-    "music": ["indie, Hindi, English, pop", "lyric analysis & storytelling subtext"],
+    "analog_art": [
+        "anime character sketches & expressive linework",
+        "pencil shading studies & value/contrast practice",
+        "vintage outfit designs & silhouette concepts",
+        "handwritten poetry & fragmented verses",
+    ],
+    "photography": [
+        "everyday candid moments & quiet scenes",
+        "composition, framing & natural lighting",
+        "moody color grading & visual storytelling",
+    ],
+    "worldbuilding": [
+        "hard sci-fi & psychological horror narratives",
+        "deep institutional lore & character arcs",
+        "anomalous physics formulations & internal logic",
+    ],
+    "music": [
+        "indie, Hindi, English & pop tracks",
+        "breaking down lyricism, metaphor & storytelling subtext",
+        "mapping the emotional tone behind melodies",
+    ],
 }
 ```
 
 ```python
-# In [2]: active radar study — Trailblizzard (v1.0-Trailblizz)
-trailblizzard = {
-    "repo": "fraxinium/Trailblizzard",
-    "layout": ["01_rec1-2"],
-    "target": "Antarctic subglacial lake Rec1-2 (574.3 km^2)",
-    "data": "36 radar frames (2011–2018) at 9.5 & 50 MHz",
-    "finding": "+3.68 to +6.02 dB uncalibrated brightness diff (2018 null)",
-    "checks": [
-        "100 blind manual echogram picks (Task 5)",
-        "linked altimetry series (Feng et al. 2026, Zenodo 18354195)",
+# In [2]: afk
+afk = {
+    "games": [
+        "Minecraft",
+        "Wuthering Waves",
+        "Silver Palace",
     ],
-    "verdict": "No liquid-water claim — crossover calibration & placebo tests not testable",
-    "next": ["Track A: exploratory anomalies", "Track B: preregistered multi-lake screen"],
+    "on_repeat": [
+        "Paaro — Aditya Rikhari",
+        "Banda Kaam Ka — Chaardiwari",
+        "Sawaal — Abhijeet Srivastava",
+        "Bad Habits — Ed Sheeran",
+        "How Long — Charlie Puth",
+    ],
+    "offline": [
+        "night walks",
+        "daydreams",
+        "having meaningful convos (short convos seem pointless to me and don't build anything much meaningful)",
+    ],
 }
-
-trailblizzard["verdict"]
-```
-
-```text
-# Out [2]:
-'No liquid-water claim — crossover calibration & placebo tests not testable'
 ```
 
 ---
