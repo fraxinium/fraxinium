@@ -36,15 +36,14 @@ technical = {
         "11.7 GHz solar transit observations",
         "custom 21 cm (1420.4 MHz) hydrogen-line feed optimization",
     ],
+    "radar_glaciology": [
+        "airborne radio-echo sounding (9.5 & 50 MHz; IceBridge / CReSIS / OPR)",
+        "subglacial lake bed-echo reflectivity at Recovery Glacier, Antarctica",
+    ],
     "simulation": [
         "gravitational N-body dynamics from scratch",
         "electromagnetic antenna modeling",
         "FDTD wave solvers",
-    ],
-    "ai_ml_data": [
-        "machine learning on noisy physical data",
-        "evolutionary algorithms",
-        "data-driven scientific modeling",
     ],
     "acoustics": [
         "room impulse responses & wave propagation",
