@@ -3,7 +3,7 @@
 # Heyya, I'm Yengkhom Arvind Singh (`Fraxinium`)
 
 **2nd-Year Integrated BS-MS Physics Student · IIT Roorkee**  
-CR, 2nd-Year BS-MS Physics · Member, Physics & Astronomy Club (PaAC), IITR  
+Class Representive · Member, Physics & Astronomy Club (PaAC), IITR  
 Radio Astronomy · Polar Radar · Computational Simulation · Acoustic Physics
 
 [![GitHub](https://img.shields.io/badge/GitHub-@fraxinium-181717?style=for-the-badge&logo=github)](https://github.com/fraxinium)
@@ -115,10 +115,10 @@ afk = {
 
 <div align="center">
 
-*A slow-burning fire lasts longer than the brightest spark.*  
+*A slow-burning fire lasts longer than the brightest spark.*\  
 — **Yengkhom Arvind Singh (`Fraxinium`)**
 
-*"Don't worry, it's not dramatic. Being open is never dramatic."*
+*Don't worry, it's not dramatic. Being open is never dramatic.*\
 — **A. M.**
 
 </div>
